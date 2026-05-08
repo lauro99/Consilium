@@ -52,7 +52,7 @@ export default function Footer() {
         <div>
           <h4 className="text-white font-semibold mb-6 tracking-wider">Aviso Legal</h4>
           <p className="text-sm font-light leading-relaxed mb-4">
-            La información presentada en esta página es de carácter informativo y no constituye asesoría legal formal.
+            Contáctenos para recibir asesoría legal formal y personalizada.
           </p>
           <a href="/politica-de-privacidad" className="text-sm text-gray-500 hover:text-amber-500 transition-colors block">Política de Privacidad</a>
           <a href="/terminos-y-condiciones" className="text-sm text-gray-500 hover:text-amber-500 transition-colors block mt-2">Términos y Condiciones</a>
